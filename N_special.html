@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veryyy Happy Birthday गोड Nandini🎂</title>
+    <style>
+        /* Enhanced CSS Styles with More Animations */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 40%, #a8edea 70%, #d4fc79 100%);
+            color: #333;
+            overflow-x: hidden;
+            position: relative;
+            line-height: 1.6;
+            scroll-behavior: smooth; /* Smooth scrolling */
+        }
+
+        /* Subtle Decorative Elements - Softened for Beauty */
+        .decorations {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* Soft Glowing Particles (Replaced Annoying Stars) */
+        .particle {
+            position: absolute;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.6), transparent);
+            border-radius: 50%;
+            animation: gentleFloat 6s infinite ease-in-out;
+            opacity: 0.7;
+        }
+
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0) scale(1); opacity: 0.5; }
+            50% { transform: translateY(-20px) scale(1.2); opacity: 0.8; }
+        }
+
+        /* Floating Roses */
+        .rose {
+            position: absolute;
+            font-size: 1.5em;
+            animation: floatRose 8s infinite ease-in-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+        }
+
+        @keyframes floatRose {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+
+        /* Peacock Feathers - CSS Shaped with Sway */
+        .peacock-feather {
+            position: absolute;
+            width: 20px;
+            height: 60px;
+            background: linear-gradient(45deg, #00bfff, #1e90ff, #00ced1);
+            border-radius: 50% 0 50% 0;
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+            animation: swayFeather 5s infinite ease-in-out;
+            opacity: 0.8;
+            box-shadow: 0 0 10px rgba(0, 191, 255, 0.5);
+        }
+
+        @keyframes swayFeather {
+            0%, 100% { transform: translateX(0) rotate(0deg); }
+            25% { transform: translateX(-10px) rotate(-5deg); }
+            75% { transform: translateX(10px) rotate(5deg); }
+        }
+
+        /* Main Wish Box - Enhanced with Pulse and Color Shift */
+        .wish-box {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 182, 193, 0.8));
+            max-width: 600px;
+            margin: 80px auto 60px;
+            padding: 50px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15), inset 0 0 20px rgba(255, 107, 107, 0.1);
+            animation: fadeInUp 1.5s ease-out, gentlePulse 3s infinite;
+            border: 4px solid transparent;
+            background-clip: padding-box;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .wish-box::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #ff6b6b);
+            border-radius: 27px;
+            z-index: -1;
+            animation: colorShift 4s linear infinite;
+        }
+
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        @keyframes gentlePulse {
+            0%, 100% { box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15); }
+            50% { box-shadow: 0 25px 60px rgba(255, 107, 107, 0.3); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(60px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .wish-box h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 3.2em;
+            color: #ff6b6b;
+            margin: 0 0 25px;
+            animation: bounceSoft 2.5s infinite;
+        }
+
+        @keyframes bounceSoft {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-8px); }
+            60% { transform: translateY(-4px); }
+        }
+
+        .wish-box .cake {
+            font-size: 4.5em;
+            margin: 25px 0;
+            animation: rotateGentle 3s linear infinite;
+        }
+
+        @keyframes rotateGentle {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .wish-box p {
+            font-size: 1.3em;
+            margin: 15px 0;
+            color: #666;
+            font-weight: 400;
+        }
+
+        /* Photos Section - More Animations (Flip on Hover) */
+        .photos-section {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 30px;
+            position: relative;
+        }
+
+        .photos-section::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 20px;
+            background: repeating-linear-gradient(90deg, transparent, transparent 10px, rgba(255, 107, 107, 0.2) 10px, rgba(255, 107, 107, 0.2) 20px);
+            animation: wave 2s linear infinite;
+        }
+
+        @keyframes wave {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-20px); }
+        }
+
+        .photos-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            text-align: center;
+            color: #4ecdc4;
+            margin-bottom: 50px;
+            animation: slideInLeft 1.2s ease-out;
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-60px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .photo-item {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 18px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s, box-shadow 0.5s;
+            animation: fadeInScale 1.5s ease-out forwards;
+            opacity: 0;
+            transform: scale(0.9);
+            perspective: 1000px;
+        }
+
+        .photo-item:nth-child(1) { animation-delay: 0.3s; }
+        .photo-item:nth-child(2) { animation-delay: 0.6s; }
+        .photo-item:nth-child(3) { animation-delay: 0.9s; }
+        .photo-item:nth-child(4) { animation-delay: 1.2s; }
+        .photo-item:nth-child(5) { animation-delay: 1.5s; }
+        .photo-item:nth-child(6) { animation-delay: 1.8s; }
+
+        @keyframes fadeInScale {
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .photo-item:hover {
+            transform: translateY(-15px) rotateY(10deg) scale(1.05);
+            box-shadow: 0 20px 40px rgba(78, 205, 196, 0.3);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: transform 0.3s;
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .photo-caption {
+            font-style: italic;
+            color: #ff6b6b;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+
+        /* Huge Message Section - Word-by-Word Fade-In */
+        .message-section {
+            background: linear-gradient(135deg, rgba(255, 107, 107, 0.15), rgba(78, 205, 196, 0.15));
+            max-width: 850px;
+            margin: 80px auto 100px;
+            padding: 50px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1), 0 0 30px rgba(255, 107, 107, 0.2);
+            position: relative;
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        .message-section::before {
+            content: '🌹';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2em;
+            animation: gentleBounce 2s infinite;
+        }
+
+        @keyframes gentleBounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-60px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .message-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            color: #45b7d1;
+            margin-bottom: 35px;
+        }
+
+        .huge-message {
+            font-size: 1.4em;
+            color: #555;
+            line-height: 1.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .huge-message span {
+            opacity: 0;
+            animation: wordFade 0.5s forwards;
+        }
+
+        @keyframes wordFade {
+            to { opacity: 1; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .wish-box, .message-section {
+                margin: 30px 20px;
+                padding: 30px;
+            }
+            .wish-box h1 {
+                font-size: 2.5em;
+            }
+            .huge-message {
+                font-size: 1.2em;
+            }
+            .photo-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .photo-item {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Subtle Decorations -->
+    <div class="decorations">
+        <div id="particles"></div>
+        <div id="roses"></div>
+        <div id="peacock-feathers"></div>
+    </div>
+
+    <!-- No Audio Elements -->
+
+    <!-- Main Wish Box -->
+    <div class="wish-box">
+        <div class="cake">🎂</div>
+        <h1>Veryyy Happy Birthday गोड Nandini🎂</h1>
+        <p>गोड नंदिनी tumala mazyakdun वाढदीवसानिमित्त खूप खूप शभेच्छा 😂😂😂 🎂 🎉🥳</p>
+        <p>आजचा दिवस खूप स्पेशल आहे तुझ्यासाठी कारण आज चंद्र सुद्धा तुमच्या साठी शुभेच्छा देन्यासाठी सुपर moon 🌕 but tuzya pasun sundar nahi 🌟</p>
+    </div>
+
+    <!-- Photos Section -->
+    <section class="photos-section">
+        <h2>Some Cherished Memories with You 💕</h2>
+        <div class="photo-grid">
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/ff9a9e/white?text=Our+Fun+Day+Out" alt="Photo 1">
+                <p class="photo-caption">Hya purple dress madhe tu sundar ani khup cute disat hoti</p>
+            </div>
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/a8edea/white?text=Laughing+Together" alt="Photo 2">
+                <p class="photo-caption">tu pratek pic madhe smile ani happy aste tashi tu roj raha</p>
+            </div>
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/fecfef/white?text=Best+Times" alt="Photo 3">
+                <p class="photo-caption">ganpati madhe saree madhe janu gauri ani khup godh ✨</p>
+            </div>
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/ff9a9e/white?text=You+%26+Me" alt="Photo 4">
+                <p class="photo-caption">lahan pani cha pic ahe tyat sudha etki godh mazyapeksha </p>
+            </div>
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/a8edea/white?text=Happy+Memories" alt="Photo 5">
+                <p class="photo-caption">blue saree madhe ya varshatla tuza one of the best pics hote🥰</p>
+            </div>
+            <div class="photo-item">
+                <img src="https://via.placeholder.com/300x200/fecfef/white?text=Forever+Friends" alt="Photo 6">
+                <p class="photo-caption">tula aatvat ahe orange saree khup chan ani Queen disat hoti faqt 3 sec madhe i smile 🎈</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Huge Message Section -->
+    <section class="message-section">
+        <h2>Eka special girl sathi cute message🌹</h2>
+        <p class="huge-message">
+            Dear आजचा दिवस तूझ्या साठी खूप आहे, की आहे नाही तर आज सर्व दुःख आणि विसर आणि एक promise kar mala ki ya pudhe tu tuzyavar pren karnar 😉
+आणि अजून एक तुम्ही तर 20 वर्षाच्या झालात manje mazya pasun tumhi khup motya ahe 😅😂😂 tumla mazykadun respect ani प्रेम 🙏💗 
+He माझ्याकडुन लहान आणि गोड आणि cute birthday wish card ahe ha mi next year tuzya sathi ek special gift ahe te tula Teva betel but ata he mazyakdun tasa enjoy kar tuza birthday😅 sorry exam 🙂🙂 sorry but ani ha mala iskon jaycha ahe kadhi janar mala tasa khup kahi bolycha but nanatar ata exam var focus
+brrrr Ani tula parat ekda🌹 happppppppy Birthday</p></section></body></html>
